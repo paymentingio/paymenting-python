@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paymenting"
+dynamic = ["version"]
+description = "Official Python SDK for the Paymenting crypto payment gateway: payments, subscriptions, sub-accounts, payouts and webhook verification."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Paymenting", email = "support@paymenting.io" }]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["paymenting", "crypto", "payments", "payment gateway", "usdt", "tron", "bitcoin", "webhook", "telegram bot"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Framework :: AsyncIO",
+    "Topic :: Office/Business :: Financial",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://paymenting.io"
+Documentation = "https://account.paymenting.io/docs/api"
+
+[tool.setuptools.dynamic]
+version = { attr = "paymenting._version.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+paymenting = ["py.typed"]
